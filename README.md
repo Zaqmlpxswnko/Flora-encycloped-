@@ -1,4 +1,5 @@
 
+
 # 🌿 Flora Arcana
 
 ### ✨ 3D Rare & Endangered Plant Encyclopedia
@@ -6,6 +7,9 @@
 An interactive **3D botanical encyclopedia** showcasing **5,000 rare, endangered, and critically endangered plant species** — rendered procedurally in real time with scientific taxonomic dossiers and cultivation guides.
 
 [**🚀 Explore Live App**](https://zaqmlpxswnko.github.io/Flora-encycloped-/) · [**🐛 Report Issue**](https://github.com/zaqmlpxswnko/Flora-encycloped-/issues) · [**📂 Source Code**](https://github.com/zaqmlpxswnko/Flora-encycloped-)
+<img width="1440" height="900" alt="09-top-angle-water-lily" src="https://github.com/user-attachments/assets/f20d5f66-4729-428c-ae7b-9130446bcfcb" /><img width="1440" height="900" alt="01-hero-nepenthes-rajah" src="https://github.com/user-attachments/assets/01a6a581-7976-42e7-b309-95256ba3d0dc" />
+<img width="1440" height="900" alt="07-encyclopedia-split-view" src="https://github.com/user-attachments/assets/a89ff0cb-7906-4ab9-8c9d-1a490b2d0b9c" />
+
 
 ## ✨ Features
 

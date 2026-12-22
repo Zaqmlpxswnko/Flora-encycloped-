@@ -1,0 +1,6 @@
+{
+  "name": "Flora Arcana",
+  "description": "An interactive 3D botanical encyclopedia featuring 5,000 rare plant species with 360-degree procedural inspection, scientific classification, and detailed care guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

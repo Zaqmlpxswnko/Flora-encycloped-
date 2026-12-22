@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #f3efe6;
+    color: #1f241e;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1f4e3d;
+    outline-offset: 2px;
+  }
+}
+
+.flora-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #c2bdb0 transparent;
+}
+
+.flora-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.flora-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.flora-scroll::-webkit-scrollbar-thumb {
+  background-color: #c2bdb0;
+  border-radius: 3px;
+}
+
+.flora-scroll::-webkit-scrollbar-thumb:hover {
+  background-color: #9e9888;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
